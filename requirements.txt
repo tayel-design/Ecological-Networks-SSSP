@@ -1,0 +1,6 @@
+networkx
+pandas
+matplotlib
+imageio
+imageio-ffmpeg
+python-pptx

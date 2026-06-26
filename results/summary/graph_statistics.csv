@@ -1,0 +1,5 @@
+Dataset,Nodes,Edges,Search component nodes,Search component edges,Source,Target,Planar
+eco-stmarks,54,356,33,165,51,14,False
+eco-mangwet,97,1492,86,1251,93,8,False
+eco-florida,128,2106,103,1579,123,16,False
+eco-foodweb-baywet,128,2106,103,1579,18,58,False
